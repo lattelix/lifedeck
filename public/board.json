@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-01T21:37:38.987Z"
+    "updatedAt": "2026-12-03T02:42:59.379Z"
   },
   "categories": [
     {
@@ -58,6 +58,18 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-mac-draw",
+      "label": "mac-draw",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-ex-ussr-kinship-research",
+      "label": "ex-ussr-kinship-research",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
     {
       "id": "gh-capricore",
       "label": "CapriCore",
@@ -834,6 +846,40 @@
           "sourceId": "leetcode",
           "itemId": "leetcode",
           "minutes": 24
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "totalMinutes": 22,
+      "byCategory": {
+        "projects": 10,
+        "algorithms": 12
+      },
+      "activities": [
+        {
+          "id": "gh_22022713814",
+          "title": "★ mac-draw",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-mac-draw",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22022541724",
+          "title": "★ ex-ussr-kinship-research",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-ex-ussr-kinship-research",
+          "minutes": 5
+        },
+        {
+          "id": "lc_2026-12-02",
+          "title": "LeetCode: 1 сабмишенов",
+          "categoryId": "algorithms",
+          "sourceId": "leetcode",
+          "itemId": "leetcode",
+          "minutes": 12
         }
       ]
     }
