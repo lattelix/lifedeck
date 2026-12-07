@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-06T12:15:14.705Z"
+    "updatedAt": "2026-12-07T13:53:14.866Z"
   },
   "categories": [
     {
@@ -58,6 +58,18 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-ai-job-search",
+      "label": "ai-job-search",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-career-ops",
+      "label": "career-ops",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
     {
       "id": "gh-mac-draw",
       "label": "mac-draw",
@@ -880,6 +892,31 @@
           "sourceId": "leetcode",
           "itemId": "leetcode",
           "minutes": 12
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "totalMinutes": 10,
+      "byCategory": {
+        "projects": 10
+      },
+      "activities": [
+        {
+          "id": "gh_22540606130",
+          "title": "★ ai-job-search",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-ai-job-search",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22540575572",
+          "title": "★ career-ops",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-career-ops",
+          "minutes": 5
         }
       ]
     }
