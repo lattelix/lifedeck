@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-07T13:53:14.866Z"
+    "updatedAt": "2026-12-08T14:41:34.385Z"
   },
   "categories": [
     {
@@ -59,6 +59,30 @@
   ],
   "items": [
     {
+      "id": "gh-graphify",
+      "label": "graphify",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-ponytail",
+      "label": "ponytail",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-figcraft",
+      "label": "figcraft",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-aurelia",
+      "label": "aurelia",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
       "id": "gh-ai-job-search",
       "label": "ai-job-search",
       "categoryId": "projects",
@@ -91,12 +115,6 @@
     {
       "id": "gh-talentbay",
       "label": "talentbay",
-      "categoryId": "projects",
-      "sourceId": "github"
-    },
-    {
-      "id": "gh-aurelia",
-      "label": "aurelia",
       "categoryId": "projects",
       "sourceId": "github"
     },
@@ -897,11 +915,19 @@
     },
     {
       "date": "2026-12-07",
-      "totalMinutes": 10,
+      "totalMinutes": 20,
       "byCategory": {
-        "projects": 10
+        "projects": 20
       },
       "activities": [
+        {
+          "id": "gh_29456706064",
+          "title": "Создал branch → aurelia",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-aurelia",
+          "minutes": 10
+        },
         {
           "id": "gh_22540606130",
           "title": "★ ai-job-search",
@@ -916,6 +942,39 @@
           "categoryId": "projects",
           "sourceId": "github",
           "itemId": "gh-career-ops",
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "totalMinutes": 15,
+      "byCategory": {
+        "projects": 15
+      },
+      "activities": [
+        {
+          "id": "gh_22642586664",
+          "title": "★ graphify",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-graphify",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22642583130",
+          "title": "★ ponytail",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-ponytail",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22641188261",
+          "title": "★ figcraft",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-figcraft",
           "minutes": 5
         }
       ]
