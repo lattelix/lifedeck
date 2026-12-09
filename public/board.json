@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-08T14:41:34.385Z"
+    "updatedAt": "2026-12-09T17:02:06.744Z"
   },
   "categories": [
     {
@@ -58,6 +58,78 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-caveman",
+      "label": "caveman",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-huashu-design",
+      "label": "huashu-design",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-autoresearch",
+      "label": "autoresearch",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-skills",
+      "label": "skills",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-agent-skills",
+      "label": "agent-skills",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-andrej-karpathy-skills",
+      "label": "andrej-karpathy-skills",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-context7",
+      "label": "context7",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-anatomy",
+      "label": "anatomy",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-rea",
+      "label": "rea",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-strix",
+      "label": "strix",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-tinyasr-openai",
+      "label": "tinyasr-openai",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
+    {
+      "id": "gh-lattelix-lab",
+      "label": "lattelix-lab",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
     {
       "id": "gh-graphify",
       "label": "graphify",
@@ -119,12 +191,6 @@
       "sourceId": "github"
     },
     {
-      "id": "gh-lattelix-lab",
-      "label": "lattelix-lab",
-      "categoryId": "projects",
-      "sourceId": "github"
-    },
-    {
       "id": "leetcode",
       "label": "LeetCode",
       "categoryId": "algorithms",
@@ -132,23 +198,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-08",
-      "totalMinutes": 10,
-      "byCategory": {
-        "projects": 10
-      },
-      "activities": [
-        {
-          "id": "gh_26543257206",
-          "title": "Push → lattelix-lab (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-lattelix-lab",
-          "minutes": 10
-        }
-      ]
-    },
     {
       "date": "2026-11-11",
       "totalMinutes": 10,
@@ -915,11 +964,27 @@
     },
     {
       "date": "2026-12-07",
-      "totalMinutes": 20,
+      "totalMinutes": 40,
       "byCategory": {
-        "projects": 20
+        "projects": 40
       },
       "activities": [
+        {
+          "id": "gh_29552254129",
+          "title": "Push → lattelix-lab (1 commits)",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-lattelix-lab",
+          "minutes": 10
+        },
+        {
+          "id": "gh_29551959037",
+          "title": "Push → lattelix-lab (1 commits)",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-lattelix-lab",
+          "minutes": 10
+        },
         {
           "id": "gh_29456706064",
           "title": "Создал branch → aurelia",
@@ -948,11 +1013,19 @@
     },
     {
       "date": "2026-12-08",
-      "totalMinutes": 15,
+      "totalMinutes": 25,
       "byCategory": {
-        "projects": 15
+        "projects": 25
       },
       "activities": [
+        {
+          "id": "gh_29581516754",
+          "title": "Создал branch → tinyasr-openai",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-tinyasr-openai",
+          "minutes": 10
+        },
         {
           "id": "gh_22642586664",
           "title": "★ graphify",
@@ -975,6 +1048,95 @@
           "categoryId": "projects",
           "sourceId": "github",
           "itemId": "gh-figcraft",
+          "minutes": 5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "totalMinutes": 50,
+      "byCategory": {
+        "projects": 50
+      },
+      "activities": [
+        {
+          "id": "gh_22803552103",
+          "title": "★ caveman",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-caveman",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22803535807",
+          "title": "★ huashu-design",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-huashu-design",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22803525290",
+          "title": "★ autoresearch",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-autoresearch",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22802402526",
+          "title": "★ skills",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-skills",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22802375454",
+          "title": "★ agent-skills",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-agent-skills",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22802367278",
+          "title": "★ andrej-karpathy-skills",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-andrej-karpathy-skills",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22802360358",
+          "title": "★ context7",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-context7",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22802345069",
+          "title": "★ anatomy",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-anatomy",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22802303258",
+          "title": "★ rea",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-rea",
+          "minutes": 5
+        },
+        {
+          "id": "gh_22802289981",
+          "title": "★ strix",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-strix",
           "minutes": 5
         }
       ]
