@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-09T17:02:06.744Z"
+    "updatedAt": "2026-12-10T18:36:14.787Z"
   },
   "categories": [
     {
@@ -58,6 +58,12 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-tinyasr-openai",
+      "label": "tinyasr-openai",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
     {
       "id": "gh-caveman",
       "label": "caveman",
@@ -115,12 +121,6 @@
     {
       "id": "gh-strix",
       "label": "strix",
-      "categoryId": "projects",
-      "sourceId": "github"
-    },
-    {
-      "id": "gh-tinyasr-openai",
-      "label": "tinyasr-openai",
       "categoryId": "projects",
       "sourceId": "github"
     },
@@ -1013,11 +1013,19 @@
     },
     {
       "date": "2026-12-08",
-      "totalMinutes": 25,
+      "totalMinutes": 35,
       "byCategory": {
-        "projects": 25
+        "projects": 35
       },
       "activities": [
+        {
+          "id": "gh_29697735250",
+          "title": "Push → tinyasr-openai (1 commits)",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-tinyasr-openai",
+          "minutes": 10
+        },
         {
           "id": "gh_29581516754",
           "title": "Создал branch → tinyasr-openai",
