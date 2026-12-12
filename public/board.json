@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-11T19:52:53.782Z"
+    "updatedAt": "2026-12-12T18:35:56.324Z"
   },
   "categories": [
     {
@@ -208,23 +208,6 @@
         {
           "id": "gh_26971910940",
           "title": "Создал branch → aurelia",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-aurelia",
-          "minutes": 10
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "totalMinutes": 10,
-      "byCategory": {
-        "projects": 10
-      },
-      "activities": [
-        {
-          "id": "gh_26912502095",
-          "title": "Push → aurelia (1 commits)",
           "categoryId": "projects",
           "sourceId": "github",
           "itemId": "gh-aurelia",
