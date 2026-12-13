@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-12T18:35:56.324Z"
+    "updatedAt": "2026-12-13T18:04:00.525Z"
   },
   "categories": [
     {
@@ -58,6 +58,12 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-lattelix-lab",
+      "label": "lattelix-lab",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
     {
       "id": "gh-tinyasr-openai",
       "label": "tinyasr-openai",
@@ -121,12 +127,6 @@
     {
       "id": "gh-strix",
       "label": "strix",
-      "categoryId": "projects",
-      "sourceId": "github"
-    },
-    {
-      "id": "gh-lattelix-lab",
-      "label": "lattelix-lab",
       "categoryId": "projects",
       "sourceId": "github"
     },
@@ -198,23 +198,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-11",
-      "totalMinutes": 10,
-      "byCategory": {
-        "projects": 10
-      },
-      "activities": [
-        {
-          "id": "gh_26971910940",
-          "title": "Создал branch → aurelia",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-aurelia",
-          "minutes": 10
-        }
-      ]
-    },
     {
       "date": "2026-11-17",
       "totalMinutes": 70,
@@ -1129,6 +1112,39 @@
           "sourceId": "github",
           "itemId": "gh-strix",
           "minutes": 5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "totalMinutes": 30,
+      "byCategory": {
+        "projects": 30
+      },
+      "activities": [
+        {
+          "id": "gh_30018521112",
+          "title": "Push → lattelix-lab (1 commits)",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-lattelix-lab",
+          "minutes": 10
+        },
+        {
+          "id": "gh_29987941679",
+          "title": "Push → lattelix-lab (1 commits)",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-lattelix-lab",
+          "minutes": 10
+        },
+        {
+          "id": "gh_29956633574",
+          "title": "Push → lattelix-lab (1 commits)",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-lattelix-lab",
+          "minutes": 10
         }
       ]
     }
