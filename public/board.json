@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-13T18:04:00.525Z"
+    "updatedAt": "2026-12-14T19:43:22.294Z"
   },
   "categories": [
     {
@@ -58,6 +58,12 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-obsidian-agent-harness",
+      "label": "obsidian-agent-harness",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
     {
       "id": "gh-lattelix-lab",
       "label": "lattelix-lab",
@@ -1144,6 +1150,31 @@
           "categoryId": "projects",
           "sourceId": "github",
           "itemId": "gh-lattelix-lab",
+          "minutes": 10
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "totalMinutes": 20,
+      "byCategory": {
+        "projects": 20
+      },
+      "activities": [
+        {
+          "id": "gh_30133081836",
+          "title": "Создал branch → obsidian-agent-harness",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-obsidian-agent-harness",
+          "minutes": 10
+        },
+        {
+          "id": "gh_30099636593",
+          "title": "Push → obsidian-agent-harness (1 commits)",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-obsidian-agent-harness",
           "minutes": 10
         }
       ]
