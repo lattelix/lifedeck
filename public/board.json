@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-17T10:10:24.125Z"
+    "updatedAt": "2026-12-18T09:52:41.718Z"
   },
   "categories": [
     {
@@ -206,9 +206,9 @@
   "days": [
     {
       "date": "2026-11-17",
-      "totalMinutes": 70,
+      "totalMinutes": 10,
       "byCategory": {
-        "projects": 70
+        "projects": 10
       },
       "activities": [
         {
@@ -218,22 +218,6 @@
           "sourceId": "github",
           "itemId": "gh-talentbay",
           "minutes": 10
-        },
-        {
-          "id": "gh_20385753045",
-          "title": "PR merged → talentbay",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 30
-        },
-        {
-          "id": "gh_20384095693",
-          "title": "PR opened → talentbay",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 30
         }
       ]
     },
