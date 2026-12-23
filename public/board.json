@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-22T10:31:18.398Z"
+    "updatedAt": "2026-12-23T10:30:49.456Z"
   },
   "categories": [
     {
@@ -58,6 +58,12 @@
     }
   ],
   "items": [
+    {
+      "id": "gh-impeccable",
+      "label": "impeccable",
+      "categoryId": "projects",
+      "sourceId": "github"
+    },
     {
       "id": "gh-lattelix-os",
       "label": "lattelix-os",
@@ -212,9 +218,9 @@
   "days": [
     {
       "date": "2026-11-20",
-      "totalMinutes": 120,
+      "totalMinutes": 20,
       "byCategory": {
-        "projects": 120
+        "projects": 20
       },
       "activities": [
         {
@@ -232,94 +238,14 @@
           "sourceId": "github",
           "itemId": "gh-talentbay",
           "minutes": 10
-        },
-        {
-          "id": "gh_27992747653",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27988663607",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27982436020",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27978711222",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27963930404",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27959364310",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27958157099",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27957603830",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27953128876",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27914899375",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
         }
       ]
     },
     {
       "date": "2026-11-21",
-      "totalMinutes": 40,
+      "totalMinutes": 5,
       "byCategory": {
-        "projects": 40
+        "projects": 5
       },
       "activities": [
         {
@@ -329,38 +255,6 @@
           "sourceId": "github",
           "itemId": "gh-talentbay",
           "minutes": 5
-        },
-        {
-          "id": "gh_27977628672",
-          "title": "DeleteEvent → talentbay",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 5
-        },
-        {
-          "id": "gh_27912989744",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27912485564",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27907572223",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
         }
       ]
     },
@@ -846,6 +740,23 @@
           "sourceId": "github",
           "itemId": "gh-lattelix-os",
           "minutes": 15
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "totalMinutes": 5,
+      "byCategory": {
+        "projects": 5
+      },
+      "activities": [
+        {
+          "id": "gh_24426735544",
+          "title": "★ impeccable",
+          "categoryId": "projects",
+          "sourceId": "github",
+          "itemId": "gh-impeccable",
+          "minutes": 5
         }
       ]
     }
