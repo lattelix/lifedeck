@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-23T10:30:49.456Z"
+    "updatedAt": "2026-12-24T10:43:18.091Z"
   },
   "categories": [
     {
@@ -217,69 +217,10 @@
   ],
   "days": [
     {
-      "date": "2026-11-20",
-      "totalMinutes": 20,
-      "byCategory": {
-        "projects": 20
-      },
-      "activities": [
-        {
-          "id": "gh_28004706419",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_27995185111",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "totalMinutes": 5,
-      "byCategory": {
-        "projects": 5
-      },
-      "activities": [
-        {
-          "id": "gh_28064102204",
-          "title": "DeleteEvent → talentbay",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 5
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "totalMinutes": 10,
-      "byCategory": {
-        "projects": 10
-      },
-      "activities": [
-        {
-          "id": "gh_27995038835",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        }
-      ]
-    },
-    {
       "date": "2026-11-23",
-      "totalMinutes": 120,
+      "totalMinutes": 15,
       "byCategory": {
-        "projects": 120
+        "projects": 15
       },
       "activities": [
         {
@@ -297,62 +238,6 @@
           "sourceId": "github",
           "itemId": "gh-talentbay",
           "minutes": 5
-        },
-        {
-          "id": "gh_28042736644",
-          "title": "Push → CapriCore (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-capricore",
-          "minutes": 10
-        },
-        {
-          "id": "gh_28041598357",
-          "title": "Push → CapriCore (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-capricore",
-          "minutes": 10
-        },
-        {
-          "id": "gh_20999000167",
-          "title": "PR opened → CapriCore",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-capricore",
-          "minutes": 30
-        },
-        {
-          "id": "gh_20995572558",
-          "title": "Fork → CapriCore",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-capricore",
-          "minutes": 5
-        },
-        {
-          "id": "gh_28023509291",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_28017017847",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_20980371578",
-          "title": "PR merged → talentbay",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 30
         }
       ]
     },
