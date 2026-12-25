@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-24T10:43:18.091Z"
+    "updatedAt": "2026-12-25T10:51:46.768Z"
   },
   "categories": [
     {
@@ -203,12 +203,6 @@
       "sourceId": "github"
     },
     {
-      "id": "gh-talentbay",
-      "label": "talentbay",
-      "categoryId": "projects",
-      "sourceId": "github"
-    },
-    {
       "id": "leetcode",
       "label": "LeetCode",
       "categoryId": "algorithms",
@@ -216,31 +210,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-23",
-      "totalMinutes": 15,
-      "byCategory": {
-        "projects": 15
-      },
-      "activities": [
-        {
-          "id": "gh_28136366797",
-          "title": "Push → talentbay (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 10
-        },
-        {
-          "id": "gh_28095658669",
-          "title": "DeleteEvent → talentbay",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-talentbay",
-          "minutes": 5
-        }
-      ]
-    },
     {
       "date": "2026-11-26",
       "totalMinutes": 20,
