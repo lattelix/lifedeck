@@ -2,7 +2,7 @@
   "profile": {
     "name": "Alex",
     "tagline": "Building Second Brain OS · dev & founder",
-    "updatedAt": "2026-12-26T10:22:11.480Z"
+    "updatedAt": "2026-12-27T10:32:09.047Z"
   },
   "categories": [
     {
@@ -212,22 +212,14 @@
   "days": [
     {
       "date": "2026-11-26",
-      "totalMinutes": 20,
+      "totalMinutes": 10,
       "byCategory": {
-        "projects": 20
+        "projects": 10
       },
       "activities": [
         {
           "id": "gh_28478803470",
           "title": "Push → CapriCore (1 commits)",
-          "categoryId": "projects",
-          "sourceId": "github",
-          "itemId": "gh-capricore",
-          "minutes": 10
-        },
-        {
-          "id": "gh_21398005434",
-          "title": "IssueCommentEvent → CapriCore",
           "categoryId": "projects",
           "sourceId": "github",
           "itemId": "gh-capricore",
